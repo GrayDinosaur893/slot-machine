@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #2c3e50;
+    font-family: 'Arial', sans-serif;
+}
+.header{
+    background-color: #a51b3e;
+    position: relative;
+    display: block;
+    height: 12vh;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+.header h1{
+    color: white;
+    padding: 1.5rem;
+    font-size: 2rem;
+}
+.header .balence{
+    right: 12rem;
+    position: absolute;
+    top: 5.7rem;
+    right: 85rem;
+    color: gold;
+    font-size: 1.2rem;
+    background-color: #a51b3e;
+    border-radius: 5px;
+    border: solid 2em #a51b3e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+.slot-machine{
+    background-color: #a509b3;
+    position: relative;
+    margin: auto;
+    width: 17rem;
+    height: 15rem;
+    right: 3rem;
+    top: 10rem;
+    background: linear-gradient(to right,#e132b0,rgba(193, 19, 193, 0.907));
+    padding: 20px;
+    border:2px solid #3c0242;
+    border-radius: 10px;
+    box-shadow: 2px 4px 2px rgba(228, 11, 199, 0.5);
+    text-align: center;
+}
+.slot-machine{
+    margin-bottom: 20px;
+    color: #34495e;
+}
+.reels{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.cover{
+    position: absolute;
+    height :40rem;
+    width: 60rem;
+    top: 13vh;
+    left: 20rem;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+button#spinButton{
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.reel {
+  background-color: white;
+  border: 2px solid #ccc;
+   background: linear-gradient( #fdfdfd 0%,
+  #e6e6e6 25%,
+  #ffffff 50%,
+  #dcdcdc 75%,
+  #fdfdfd 100%);
+  box-shadow:  20px 20px 60px #d1d1;
+  border-radius: 10px;
+
+  width: 8rem;
+  height: 8rem;
+
+  position: relative;
+  overflow: hidden;
+
+  margin: 0 10px;
+}
+
+
+#result{
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #f7def1;
+    font-weight: bold;
+    position: absolute;
+    top: 30rem;
+    left: 26rem;
+}
+.reel::before {
+  content: "🍒\A 🍋\A 🔔\A 7️⃣\A ⭐\A 🍒\A 🍋\A 🔔\A 7️⃣\A ⭐";
+  white-space: pre;
+  position: absolute;
+  width: 100%;
+  line-height: 8rem;
+  font-size: 2rem;
+  text-align: center;
+  left: 2px;
+
+
+  transform: translateY(var(--y, 0px));
+  transition: transform 1.5s cubic-bezier(.17,.67,.35,1);
+}
